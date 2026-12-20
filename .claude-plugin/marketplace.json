@@ -1,0 +1,14 @@
+{
+  "name": "automations-quora-ads-optimizer",
+  "description": "Quora Ads Optimizer from Automations.app",
+  "owner": {
+    "name": "Automations.app"
+  },
+  "plugins": [
+    {
+      "name": "quora-ads-optimizer-skills",
+      "source": ".",
+      "description": "Quora Ads skills for question, topic and keyword targeting, Promoted Answers, creative, bidding, conversion tracking, attribution, reporting, and campaign optimization."
+    }
+  ]
+}

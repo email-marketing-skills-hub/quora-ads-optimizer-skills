@@ -1,0 +1,28 @@
+{
+  "name": "quora-ads-optimizer-skills",
+  "displayName": "Quora Ads Optimizer - Automations.app",
+  "version": "1.0.0",
+  "description": "Quora Ads skills for question, topic and keyword targeting, Promoted Answers, creative, bidding, conversion tracking, attribution, reporting, and campaign optimization.",
+  "author": {
+    "name": "Automations.app",
+    "url": "https://automations.app/"
+  },
+  "homepage": "https://automations.app/",
+  "supportUrl": "https://automations.app/",
+  "icon": "./.claude-plugin/icon.png",
+  "license": "MIT",
+  "keywords": [
+    "Quora Ads",
+    "Quora advertising",
+    "paid media",
+    "question targeting",
+    "topic targeting",
+    "keyword targeting",
+    "Promoted Answers",
+    "Quora Pixel",
+    "Conversions API",
+    "campaign optimization",
+    "ads reporting",
+    "agent skills"
+  ]
+}
